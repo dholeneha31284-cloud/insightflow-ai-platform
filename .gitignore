@@ -1,0 +1,33 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+logs/
+
+# Vector Database
+vector_db/
+
+# IDE
+.vscode/
+.idea/# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+logs/
+
+# Vector Database
+vector_db/
+
+# IDE
+.vscode/
+.idea/
